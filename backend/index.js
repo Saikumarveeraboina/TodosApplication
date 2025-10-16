@@ -7,12 +7,14 @@ const app = express()
 app.use(cors())
 app.use(express.json())
 
+
 const db = mysql.createConnection({
      host : 'localhost',
     user: 'root',
     password: 'saikumar2005',
     database : 'todo'
 })
+
 
 db.connect((err) => {
     if (err) {
@@ -41,7 +43,7 @@ app.post('/add-item', (req, res) => {
             console.log("error occured", err)
             return
         }
-        console.log("Created succesfully")
+        console.log("Created succesfully guys")
     })
     res.send("Added Succesfully")
 })
